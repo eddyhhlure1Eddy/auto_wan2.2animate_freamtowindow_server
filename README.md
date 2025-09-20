@@ -1,5 +1,7 @@
 # Auto Frame Window Calculator for ComfyUI
 
+<img width="1082" height="393" alt="image" src="https://github.com/user-attachments/assets/1ffab642-cc13-436d-bcb5-08ce3645e731" />
+
 **Author**: eddy
 **Note**: Specifically designed WindowOfFrame solution for server environments
 
@@ -89,4 +91,5 @@ This WindowOfFrame calculator is specifically optimized for server environments:
 3. Find the FrameRateCalculator category in the node menu
 
 ---
+
 **Developed by eddy for professional server deployments**
